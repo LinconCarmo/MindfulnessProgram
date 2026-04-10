@@ -1,0 +1,14 @@
+c:\Users\BadWo\Desktop\MindfulnessProgram\bin\Debug\net10.0\inheritance.exe
+C:\Users\BadWo\Desktop\MindfulnessProgram\bin\Debug\net10.0\inheritance.deps.json
+C:\Users\BadWo\Desktop\MindfulnessProgram\bin\Debug\net10.0\inheritance.runtimeconfig.json
+c:\Users\BadWo\Desktop\MindfulnessProgram\bin\Debug\net10.0\inheritance.dll
+c:\Users\BadWo\Desktop\MindfulnessProgram\bin\Debug\net10.0\inheritance.pdb
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.AssemblyInfoInputs.cache
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.AssemblyInfo.cs
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.csproj.CoreCompileInputs.cache
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.dll
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\refint\inheritance.dll
+c:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.pdb
+C:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\inheritance.genruntimeconfig.cache
+C:\Users\BadWo\Desktop\MindfulnessProgram\obj\Debug\net10.0\ref\inheritance.dll
